@@ -15,7 +15,7 @@ send changes there.
 ## Manual install
 
 ```sh
-openclaw plugins install git:github.com/<owner>/mist-push
+openclaw plugins install git:github.com/jooo-sh/mist-push
 ```
 
 Then enable it with conversation access, which it needs to read finished replies:
