@@ -1,0 +1,20 @@
+{
+  "id": "mist-push",
+  "name": "Mist push",
+  "version": "0.2.0",
+  "description": "Sends replies to the Mist iOS app as encrypted Bark notifications while the app is closed.",
+  "activation": {
+    "onStartup": true
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "skipChannels": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Channels whose replies never go to Bark, for example [\"telegram\"] when that app already notifies you."
+      }
+    }
+  }
+}

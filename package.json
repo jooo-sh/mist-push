@@ -1,0 +1,20 @@
+{
+  "name": "mist-push",
+  "version": "0.2.0",
+  "description": "OpenClaw plugin: Bark push notifications for the Mist iOS app",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "index.ts",
+    "openclaw.plugin.json",
+    "README.md"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.8.0"
+  }
+}
